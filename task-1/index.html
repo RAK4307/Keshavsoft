@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Earth - Environmental Conservation</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center text-success fw-bold fs-4" href="index.html">
+                <i class="bi bi-leaf-fill me-2"></i>
+                <span>Green Earth</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center gap-2">
+                    <li class="nav-item">
+                        <a class="nav-link active text-success px-3 py-2 fs-6" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-3 py-2 fs-6" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-3 py-2 fs-6" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section (background image with overlay) -->
+    <section class="py-5 text-white mt-5 position-relative" style="background-image: url('https://irisholidays.com/keralatourism/wp-content/uploads/2017/02/kerala-images-photos.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+        <!-- Overlay to improve text contrast -->
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50" aria-hidden="true"></div>
+
+        <div class="container min-vh-100 d-flex align-items-center py-5 position-relative">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <!-- Shaded backdrop for hero content -->
+                    <div class="p-4 p-md-5 rounded-4 bg-black bg-opacity-50 shadow-lg">
+                        <span class="badge bg-white text-success mb-3">Welcome to Green Earth</span>
+                        <h1 class="display-4 fw-bold mb-4">Protecting Our Planet For Future Generations</h1>
+                        <p class="lead mb-4">Join our mission to preserve nature and create a sustainable future through conservation, education, and action.</p>
+                        <div class="d-flex gap-3 flex-wrap">
+                            <a href="#donate" class="btn btn-light btn-lg" data-bs-toggle="modal" data-bs-target="#donateModal">
+                                <i class="bi bi-heart-fill me-2"></i>Support Us
+                            </a>
+                            <a href="about.html" class="btn btn-outline-light btn-lg">
+                                <i class="bi bi-arrow-right me-2"></i>Learn More
+                            </a>
+                        </div>
+                        <div class="row mt-5 g-4">
+                            <div class="col-4">
+                                <h2 class="fw-bold">50K+</h2>
+                                <p class="mb-0 opacity-75">Trees Planted</p>
+                            </div>
+                            <div class="col-4">
+                                <h2 class="fw-bold">100+</h2>
+                                <p class="mb-0 opacity-75">Projects</p>
+                            </div>
+                            <div class="col-4">
+                                <h2 class="fw-bold">10K+</h2>
+                                <p class="mb-0 opacity-75">Volunteers</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section id="mission" class="py-5 bg-success-subtle">
+        <div class="container">
+            <h2 class="text-center text-success-emphasis mb-5">Our Mission</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card border-0 h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=2613" class="card-img-top" alt="Forest Conservation">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-success-subtle rounded-circle d-inline-flex align-items-center justify-content-center me-2" style="width: 40px; height: 40px;">
+                                    <i class="bi bi-tree text-success"></i>
+                                </div>
+                                <h3 class="h5 text-success mb-0">Forest Conservation</h3>
+                            </div>
+                            <p class="text-muted">Our forest conservation initiatives focus on protecting vital ecosystems and restoring degraded forests. We work with local communities to:</p>
+                            <ul class="text-muted">
+                                <li>Plant native tree species</li>
+                                <li>Protect wildlife habitats</li>
+                                <li>Prevent deforestation</li>
+                                <li>Support sustainable forestry</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 h-100 shadow-sm">
+                        <img src="https://thumbs.dreamstime.com/b/celebrate-world-water-day-clean-drop-fresh-blue-ripples-saving-environment-embracing-ecology-featuring-nasa-349203350.jpg" class="card-img-top" alt="Clean Water Conservation">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-success-subtle rounded-circle d-inline-flex align-items-center justify-content-center me-2" style="width: 40px; height: 40px;">
+                                    <i class="bi bi-droplet text-success"></i>
+                                </div>
+                                <h3 class="h5 text-success mb-0">Clean Water</h3>
+                            </div>
+                            <p class="text-muted">We're committed to preserving and protecting water resources worldwide through:</p>
+                            <ul class="text-muted">
+                                <li>Water conservation programs</li>
+                                <li>Marine ecosystem protection</li>
+                                <li>Clean water access initiatives</li>
+                                <li>Water pollution prevention</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&q=80&w=2572" class="card-img-top" alt="Renewable Energy">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-success-subtle rounded-circle d-inline-flex align-items-center justify-content-center me-2" style="width: 40px; height: 40px;">
+                                    <i class="bi bi-sun text-success"></i>
+                                </div>
+                                <h3 class="h5 text-success mb-0">Renewable Energy</h3>
+                            </div>
+                            <p class="text-muted">Our renewable energy initiatives promote sustainable power solutions through:</p>
+                            <ul class="text-muted">
+                                <li>Solar power projects</li>
+                                <li>Wind energy development</li>
+                                <li>Community energy programs</li>
+                                <li>Clean energy education</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Modal -->
+    <div class="modal fade" id="contactModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Quick Contact</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="3" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light pt-5 pb-3">
+        <div class="container">
+            <div class="row gy-4">
+                <!-- About -->
+                <div class="col-lg-4">
+                    <a class="d-inline-flex align-items-center mb-3 text-decoration-none" href="index.html">
+                        <i class="bi bi-leaf-fill text-success fs-4 me-2"></i>
+                        <span class="h5 mb-0 text-light">Green Earth</span>
+                    </a>
+                    <p class="text-light opacity-75">Committed to protecting our planet through community-led conservation, education, and sustainable practices.</p>
+                    <ul class="list-unstyled small text-light opacity-75">
+                        <li class="mb-1"><strong>Address:</strong> Guntur, Andhra Pradesh, India</li>
+                        <li class="mb-1"><strong>City:</strong> Guntur</li>
+                        <li class="mb-1"><strong>Phone:</strong> +1 (555) 123-4567</li>
+                    </ul>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-4">
+                    <h5 class="text-light mb-3">Quick Links</h5>
+                    <div class="row">
+                        <div class="col-6">
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+                                <li class="mb-2"><a href="about.html" class="text-light text-decoration-none">About</a></li>
+                                 <li class="mb-2"><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+                            </ul>
+                        </div>
+                        
+                    </div>
+                </div>
+
+                <!-- Newsletter & Social -->
+                <div class="col-lg-4">
+                    <h5 class="text-light mb-3">Stay connected</h5>
+                    <p class="text-light opacity-75 small">Subscribe to our newsletter for updates, events, and volunteer opportunities.</p>
+                    <form class="d-flex mb-3" role="search" onsubmit="event.preventDefault();">
+                        <input type="email" class="form-control form-control-sm me-2" placeholder="Email address" aria-label="Email address" required>
+                        <button class="btn btn-success btn-sm" type="submit">Subscribe</button>
+                    </form>
+
+                    <div class="d-flex align-items-center gap-2">
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-top border-secondary mt-4 pt-3 text-center">
+                <p class="mb-0 small text-light opacity-75">&copy; 2025 Green Earth. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
